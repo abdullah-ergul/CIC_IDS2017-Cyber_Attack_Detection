@@ -1,0 +1,27 @@
+# Data and generated artifacts
+raw/
+data/
+parquet_by_day_gpu/
+cic_gpu_work/
+*.parquet
+*.zip
+*.pcap
+*.pcapng
+*.csv.gz
+*.npz
+*.pt
+*.pth
+*.pkl
+*.joblib
+*predictions*.csv
+*all_preds*.csv
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+# Editor / OS
+.vscode/
+.DS_Store
