@@ -6,8 +6,8 @@ A comparative benchmark of **Spark RAPIDS ML, RAPIDS cuML, Ray, XGBoost and PyTo
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-3.5-E25A1C?logo=apachespark&logoColor=white)
 ![GPU](https://img.shields.io/badge/GPU-NVIDIA%20A100-76B900?logo=nvidia&logoColor=white)
 
-**Author:** Abdullah ERGÜL
-**Academic context:** Big Data Analytics course project, M.Sc. in Computer Science, Kocaeli University, 2026.  
+**Author:** Abdullah ERGÜL<br>
+**Academic context:** Big Data Analytics course project, M.Sc. in Computer Science, Kocaeli University, 2026.<br>
 **Full report (Turkish):** [Report_TR.pdf](reports/Report_TR.pdf)
 
 ## Overview
